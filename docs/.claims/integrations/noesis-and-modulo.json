@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:7c1da1a95e5d67192729f9a69d0a57a33acea561be656b216bba3ef73212f36f",
+  "claims": [
+    {
+      "id": "claim_24912e903caa4c608def7ffaf518b293",
+      "statement": "Noesis is told not to fetch the page itself; it stores the text that was reviewed.",
+      "evidence": [
+        {
+          "resource": "repo://core.js#L126-L131",
+          "version": "repo-lines-v1:sha256:f58be5ce9b123fe5747371cd1bf435a305e35add64938a374a7c83b436e2c44a:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNWVlZjJkZTRiMmY2Nzg2YWQwOTMyZDQ0M2VkM2MwM2ExOWFkMzljZTcyZTYxZmNmN2JlNzU4NzIzMzZjNjExNSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMjJkMTFjYWY0M2U5N2VmMzY5ZTZiZWVkMWEyNjhiZDA1ODM4ZjI5YjlkZDI1NGJmNjliYTY0ODg0MTQ3MjM0YSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNDllYzJiODVkZmMyNWI3YWJlN2FjY2ZlYzMyYTM5ZTU5YWYwMWI1YzQ5NDI3ZGE1MTE1MzE4NmFmZTFhMmUxYyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZjAxYTJlMzE3Zjc5ZTI5OTU3N2Y0MTBkOGExNDU1YjUyZTU2NmZiMGFhMmNlYmE4MjI2OTIxZjQzNTYxN2I4NSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_5f26a74293fa41e58ea22d9e7552e3be",
+      "statement": "Every action other than save is stored as a research request only.",
+      "evidence": [
+        {
+          "resource": "repo://core.js#L116-L120",
+          "version": "repo-lines-v1:sha256:c444201403fc6f7f0e49b269c9b27c83cf8ad90fb6a9032c9abddf408c400c0f:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYWFhODgwNjgzOWNmNjQzZWQ3ZjcwMzQyZTVmYzdkNjM1ODYxMjcyNmJmNjRhZmY4NzI1MWYxN2IxZmQ4YjQyNSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiODNjMGFjMzQxYWUwMDc4YjAyMTkzZTM3MjlhNWMzYWRmY2M3NmZlZTg4N2FkMTNkY2NhOWNlNWQ0OGE3MWZlOCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiY2RmMGRmZTBjZjIzMGQxOWM1MjEzMDE0NjMwYzE3YTMwNDMzZjJlOWMxMmIzNGU5MTEzNjdiM2ZkNTFmZGFlYSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNjBiMGI3OGU1OWZjYjgxNThjMTYzMjY1Y2E3NzNiMDU1MmFhYmVlMWIzOWFiZTdkM2YzZTgwYTlmNmVlODQ4YiJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_8200a5e9093b4866b387ef189da91ae8",
+      "statement": "The client stops reading an event stream once the answer with its own request ID has arrived.",
+      "evidence": [
+        {
+          "resource": "repo://core.js#L18-L43",
+          "version": "repo-lines-v1:sha256:abf15c127629ec011b7cafbcb483a4b9b9fd1a78058064deebaaaa3433005293:eyJzZWxlY3RlZExpbmVDb3VudCI6MjYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQ0NWEzNDZkNmMzNmUzNWEzYzExMTM2YjJhMzEzZmIxOGE5ZWRiYzUxZWZkMzg3YTc0YzNlMzU4MWNkZmQ4OGEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQxMmNhMzQ1Y2NmNzViZjljMDgwNmJjZTY5NWJlOGRlODA4Yjc5OTg0MjUxYTdhNTRkMjAyY2Y2MTAxZGQ0NTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImJhOGY2ZTc0OTIzMDEwMTY3YWVhYTJhOGVjY2Y5ZmJmYjEwMGQ5ZWE2ODgzYzEzZTJhMzJkOTNmNDYzMDVmZDkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjYyZWU4M2VkZGFhYjAxYmVkMjJmZDhkZTg2ODRhZmMxYTczYTYwNzYxZjFlNzk1ZDNiY2NhNmUwM2I4ZDI5MDYifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_7e145a5dab7d402f818a976dd0df477f",
+      "statement": "A routed capture that already exists in Modulo is reported as replayed, and one with a different session is an error.",
+      "evidence": [
+        {
+          "resource": "repo://modulo.js#L46-L51",
+          "version": "repo-lines-v1:sha256:461938c9ee4657d977f8f9824c2053e037ddc2621d1db99d4584175bd267d4ba:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMDM1ZmEzYTBkOWM0NTVjMWY2YTVlOTU5NDFhNGE2MDYxMTQzNTdkODczMzc5ZGMzZTE3NGNjYjEzNzkxZDE4NiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMjdlNTc4OGQ1ZDlkNzNkMjRhODFkYmMwYTVhNzRiZmE4MmM5YzNiM2FmOTllNTJhZjc5NmU5MGI0NjhhOGEzZCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiOWNmY2Y3ZGE1NmZkYTNlY2NmNjIyZjQ3NDgyZjdiOWNmNTA2NDM4YWJjOTc2YmRkM2ZhM2M1N2ExODg1NTc2MyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYmZjNGM2ODI1ZWQ0YjE5YTJhZDA2ZWMxMjJhNDg4MDQ3ODhjYzdkZTVkMDkzMGJmNDVkOTE4NzI5YTQ4MGFmYSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_98754c4cb53144d2a471b26ef61221d1",
+      "statement": "The write to Modulo sends the version that was read and keeps all other fields and resources.",
+      "evidence": [
+        {
+          "resource": "repo://modulo.js#L67-L70",
+          "version": "repo-lines-v1:sha256:790f758161156721014609c4aa4304e04e0547e9518b0666925204ec8a9b21b2:eyJzZWxlY3RlZExpbmVDb3VudCI6NCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYTcxMmI3ZjFjN2UwNmQ0OGQ0NGQ0NGU1YzMwOTA5ODhjMDUxNGNiNWMxNjA2YWMxMzg2NTM3ZGM2YjdjYTMyOCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiM2EzZTQ2Zjk0Mjc2YjZmNmY0ZWQxZjAyYWY3OGJlZjZhMmVlMWM0MzlkZDU1ODRiOTczOTQ4MzEzMjE0ZDJiNyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNDAwMjBiYTAwNDJjMWU5ZGU1MWQ5YjZiZjg3OTNlMmY1ZDExYjI0MDlkOTdjZjY2OGUyOTAwZmY3ODhmOTZjYSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjIsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNzE4ZDgxMDBmZDNjMTVkYjU5NGRhMGVjM2NlZDI3OTAyNDkwYTIzZTJiMWFkNzIzZTk2MWU1YWQ4ZWYwZWI0YSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_61301161fa154fa9a598539b6a3c2299",
+      "statement": "Areas are not sent to Noesis as workspace links.",
+      "evidence": [
+        {
+          "resource": "repo://capture.js#L68-L73",
+          "version": "repo-lines-v1:sha256:b7331b77841c5c71b9b3989474ba1118237bbb4dd5bbf380d5d8eff14fc33fbb:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOThjNzk3Nzc1M2Y0ZWJiYmQ5MTk1MWQ5YWYxMDM4MGE0Zjk2YjI4YWVjNTg0MjE0MTUyMzUyY2Y4NTg4OGQ3ZCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNDEyY2EzNDVjY2Y3NWJmOWMwODA2YmNlNjk1YmU4ZGU4MDhiNzk5ODQyNTFhN2E1NGQyMDJjZjYxMDFkZDQ1MSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYzcwZTRmYjViMThhNWNmZjE4OWQyNjcwZGZjNTc5YWNlYWNhZmE2ZjE3OGYyYWE0MWI2ODA5OTMwY2Q1NzAxYiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjAsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.11.0",
+    "at": "2026-12-24T00:07:25.553Z"
+  }
+}

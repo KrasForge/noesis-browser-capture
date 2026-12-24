@@ -6,6 +6,8 @@ Firefox 142+ desktop extension for the BROWSE-CAPTURE project. The browser
 collects an explicitly reviewed payload; Noesis stores sources and research
 requests; optional Modulo routing stores a session reference linked to work.
 
+How it works inside: the [wiki](docs/quickstart.md), written with [OpenWiki](https://github.com/langchain-ai/openwiki).
+
 ## Install and connect
 
 1. Open `about:debugging#/runtime/this-firefox`, choose **Load Temporary Add-on**,

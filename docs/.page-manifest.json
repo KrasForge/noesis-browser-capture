@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "pages": {
+    "/docs/architecture/capture-flow.md": {
+      "pageVersion": "sha256:da40e1f7f5dba0197edb9b63cda37a51619b4c65256ae107ef7f08b1ac09f8ec",
+      "completedBy": "claude-code",
+      "completedRunId": "c7412f38-4228-45a0-b064-987db9ed40da",
+      "gitHead": "7372b50c3084ef614e94c09a6a8499d5ff6fc703",
+      "sourceFingerprint": "sha256:fb8fea5f42ad9743ac77be6693df228cd3e95b69f187e421bfa9326e06cd2f0d"
+    },
+    "/docs/concepts/privacy.md": {
+      "pageVersion": "sha256:1f70b4594fb2b9fcb27cf0b58e3aa434cc7f1a403930fc20f6eaffb89199c796",
+      "completedBy": "claude-code",
+      "completedRunId": "c7412f38-4228-45a0-b064-987db9ed40da",
+      "gitHead": "7372b50c3084ef614e94c09a6a8499d5ff6fc703",
+      "sourceFingerprint": "sha256:fb8fea5f42ad9743ac77be6693df228cd3e95b69f187e421bfa9326e06cd2f0d"
+    },
+    "/docs/concepts/queue-and-retries.md": {
+      "pageVersion": "sha256:87c80b8ba6bdc8baeff816b95fbb495342fc3cd121d6e5b117773c8fc7bd83fc",
+      "completedBy": "claude-code",
+      "completedRunId": "c7412f38-4228-45a0-b064-987db9ed40da",
+      "gitHead": "7372b50c3084ef614e94c09a6a8499d5ff6fc703",
+      "sourceFingerprint": "sha256:fb8fea5f42ad9743ac77be6693df228cd3e95b69f187e421bfa9326e06cd2f0d"
+    },
+    "/docs/integrations/noesis-and-modulo.md": {
+      "pageVersion": "sha256:7c1da1a95e5d67192729f9a69d0a57a33acea561be656b216bba3ef73212f36f",
+      "completedBy": "claude-code",
+      "completedRunId": "c7412f38-4228-45a0-b064-987db9ed40da",
+      "gitHead": "7372b50c3084ef614e94c09a6a8499d5ff6fc703",
+      "sourceFingerprint": "sha256:fb8fea5f42ad9743ac77be6693df228cd3e95b69f187e421bfa9326e06cd2f0d"
+    },
+    "/docs/operations/local-service.md": {
+      "pageVersion": "sha256:2c329eb9873345feffef4cd47fb9e129749bf1ec9fcce611c65983e070dcbb62",
+      "completedBy": "claude-code",
+      "completedRunId": "c7412f38-4228-45a0-b064-987db9ed40da",
+      "gitHead": "7372b50c3084ef614e94c09a6a8499d5ff6fc703",
+      "sourceFingerprint": "sha256:fb8fea5f42ad9743ac77be6693df228cd3e95b69f187e421bfa9326e06cd2f0d"
+    },
+    "/docs/quickstart.md": {
+      "pageVersion": "sha256:96dccb295cd10e9b86ca49d0126bddab902e5cc6015ba6d9a1c15e46623c7057",
+      "completedBy": "claude-code",
+      "completedRunId": "c7412f38-4228-45a0-b064-987db9ed40da",
+      "gitHead": "7372b50c3084ef614e94c09a6a8499d5ff6fc703",
+      "sourceFingerprint": "sha256:fb8fea5f42ad9743ac77be6693df228cd3e95b69f187e421bfa9326e06cd2f0d"
+    },
+    "/docs/testing/tests.md": {
+      "pageVersion": "sha256:e45f28b23a8a0caf890931a06bb8c1a6cdebddc55818c660295ec2ef84518085",
+      "completedBy": "claude-code",
+      "completedRunId": "c7412f38-4228-45a0-b064-987db9ed40da",
+      "gitHead": "7372b50c3084ef614e94c09a6a8499d5ff6fc703",
+      "sourceFingerprint": "sha256:fb8fea5f42ad9743ac77be6693df228cd3e95b69f187e421bfa9326e06cd2f0d"
+    }
+  }
+}

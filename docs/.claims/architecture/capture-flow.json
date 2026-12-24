@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:da40e1f7f5dba0197edb9b63cda37a51619b4c65256ae107ef7f08b1ac09f8ec",
+  "claims": [
+    {
+      "id": "claim_75abb975b82d4499949b1813702a3c5a",
+      "statement": "The popup does not read page text when it opens; reading needs the selection unit or the article button.",
+      "evidence": [
+        {
+          "resource": "repo://popup.js#L139-L148",
+          "version": "repo-lines-v1:sha256:f820328b1366fa989abe504b6cc208ddb7315233d4f7e006dc82efca32039fe6:eyJzZWxlY3RlZExpbmVDb3VudCI6MTAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjFhZjYzMTA3ZTllNjA4ODBiYzIzZmRiNWZjMWZjOGU1ZTM2NzlmZDViYjcxZDljYWJkNjA5ZWUxMGMxNzBjYjIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjNhM2U0NmY5NDI3NmI2ZjZmNGVkMWYwMmFmNzhiZWY2YTJlZTFjNDM5ZGQ1NTg0Yjk3Mzk0ODMxMzIxNGQyYjciLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImYzMDE1YTg3N2NiNTg4ZTc4YjA4MGUxMzJkNGVlZjZjMjY0YjU3N2ZhNjk0ZDM3YWMwZjBiNDVkZTEzMGU3YjYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImQ4OWJlYzFiZTlhYWU0NTRiNDY3Yzc5ZjA4NTAyMGNkZmNiYzczOTg1OTJiNTgyYTRkNjUyYmMyZjQ5NzhiNDYifQ"
+        },
+        {
+          "resource": "repo://popup.js#L83-L88",
+          "version": "repo-lines-v1:sha256:4a90da8a56e8422f1da54767bb55d1efefc45a06c5168cc32b6c76056037fbfd:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYTM3ZmU1OWI5YjgzOWUxYmM4YzU1ZThlYzlkY2FmODE0N2IwMzk1MGE4NDY3ODM1YmE3ZGIwMTA4OGE2NTJiYiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNWI3NDFkMmMwOGU2ZjUxMGI3ZTlhMjY0ZjM3OGY5Y2UwMDQ5YTUwNGUwZTdlZjVkNjdjZDNlYTgxM2Y4NTQ3NCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYTk3OThkOGUwOTY1ODI5YTQ1MDI0MTMzMGU3NDFkNGFkYjFhYzhmMDk3MDkyNWI0YTljOTI1NDdjNjI3YWY1OSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNjBhYWQ1ZGRlYmIyODZmODFkNDM4MDU0M2U5ODQ0NDJkZjZhMGM3NjQ4NjliZTg1YTllN2Y0NGQ2M2YzNjUyMCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_521c6291801f48c48080e442061344dd",
+      "statement": "Background operations run strictly one after the other through a promise chain.",
+      "evidence": [
+        {
+          "resource": "repo://background.js#L2-L7",
+          "version": "repo-lines-v1:sha256:ed4fd5977d7666b57ffb604a0a0fdf2687fdfc0ea84bd32c178ff38a345f742b:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNzM2YjBmMzQ5MzgzZjE5ZTEzNTExMDBkZTllNjlhMzNiM2YyZmJhYjhjYTMwYWE5MTRkYzRiMTljOWJlNjgzZiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNDEyY2EzNDVjY2Y3NWJmOWMwODA2YmNlNjk1YmU4ZGU4MDhiNzk5ODQyNTFhN2E1NGQyMDJjZjYxMDFkZDQ1MSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjEsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMmNjMjZlZGY2MGQ5MmM5ZTkxNGE4MTc5NzljZTFmZGQ5ZjA3YjdhMTVhZGEyYmZmOTlkZGRjY2UzODYwMTRmYiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZjBmM2E0MDUxZTQxZGI0NjgzMmI4MmRkODRjOWUxYjRkMzg2NzI0OTZlMzUzNjRkMjk5YzEyNjE2NWI3ZjgxZCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_d678890a4f4e4c3d9e6374d3a7265887",
+      "statement": "The background page ignores messages that do not come from the extension's own pages.",
+      "evidence": [
+        {
+          "resource": "repo://background.js#L8-L9",
+          "version": "repo-lines-v1:sha256:f0581620fc55b1f205c69b723ca5ccf16547eba91694f356cae8bb01f10553a2:eyJzZWxlY3RlZExpbmVDb3VudCI6MiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNGI3NjMzOWRlZDVlZTIwOTA2ZjIzMWI1YzI2NGEyZmRlYmE4NzNlOWFiZmE5ZDdkNjc2ZjgwZWY2NTc1MzA1MiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMWQwYjhhOWI4ZDI3MjNmYzcwNTM1NjIwYjZiMzE4MmIxMTFiMTAxYzk3NmY4M2YyNzQ2ODdkNjFmMzNjMzk4MSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMzk5YjIxNWYxNmUyYjQ2MWQ3ZGFiM2ZiNTIyYTJlMDViYTIwMzhmNjk5ZmRjMWYzMGNiNjViNjhjY2ZiYjllZiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiY2Q2YTViNTZjY2RhNTllZDk0YWEzYTkyZWVjMjE4NTc2NDFjZDU0NmQ2YTJkMWEwMjY3ZWMzYzBmNDQ2OGU4OCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_d81e6514b7494973a086722b16468326",
+      "statement": "A capture is written to local storage before it is sent, by separate enqueue and send messages.",
+      "evidence": [
+        {
+          "resource": "repo://popup.js#L121-L122",
+          "version": "repo-lines-v1:sha256:306169658e3da3c640fc36c51d86f01732e92e3c18a706cfd481c037664c4698:eyJzZWxlY3RlZExpbmVDb3VudCI6MiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMzcwMmM2ZTlmNzUyNDc2ODg2NWJlODc4MTRmZWIxMzVlMmYwYzhkZTZkMmFhZjU1YjU3OWFmMDFiNTU2YjYxYiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNzBkOTViNTg2ZjA0YzNhZThlOWQ5NzA3MmRiMDZhZWYxMzBhNWFjYTgyMDllNThmODEyNDRiNjYwYTI1ODlkNCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZmI0MDI5NDAwYjNjNmY1YmNiNWY0MjcxZjhmZTNhZGYzNjE3YTNjZTllMDIwYjFhMGE0NTViNmI2N2FmMGMxNSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYzQ1NzNhZDg4Mjk4YWI2OGYzMjBiNDE3MDNhYTkzNDJhNzRlNTc2ZTQ1MzE4YWUxN2MyYTVlYThiNDM2NzgxOSJ9"
+        },
+        {
+          "resource": "repo://queue.js#L32-L39",
+          "version": "repo-lines-v1:sha256:c58101a8e534b339367ec92bec1e4c18a85592d6ba436592a9eca002e980d030:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMGRhNTE2ZmUzYmYzNjVhZWMwZDg5OTcyYjJmM2Q4OGIxMTExODllZWJhZmJlOWU3MDgxNTRiZGQ2OTQ4MTA1NSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNjk0YTc3NWQ3OTkxNmEzYTJmZTUxMzZhNzJjNjZhMmE0NDkzMTdjNjY4YTBjMzYzNGJkNTEwNWE0ODA3ZjE2YyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMzg5NDlmNDU3M2IxNTMyODI4ZGM3Yzc0YTdhMTE4NmJmMWZjMDg1MDk2YjFlODMwN2I4YTg2ZDFiMzg1MDBmYyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNDYyZDZmODJmMWE2Y2ZlNjNjZDI1OGFhZTgxZTQzMjZmYjJlNTZjMzM5NDkyNjg1ZWEzODcwYjZhOGIwYTBmNSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_21a48ad4ade84993a87b6b17b9c7f5ff",
+      "statement": "Article extraction skips form fields, editable regions and elements that are not visible.",
+      "evidence": [
+        {
+          "resource": "repo://extraction.js#L15-L19",
+          "version": "repo-lines-v1:sha256:606d8d83810a2435cf2be047114cffb9be2cc65182467a9593360ae79e63415b:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNDk5NTZlZmViMDY2YTU4NGMzODEzMTY3Y2RjNGIzNDVmY2RjYjQ5MTI2ZDcxODNkYmY1OTE5NTY0ZmJjNjljYiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMTZmM2VkNjZmNjNkM2ZkZGE1MmVlMTAzYmVmODE3MWY3MzI5OTM3ZTMzYzExMGRjZTk2OTg1OGUyOWE1MGQ1ZCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiN2I0ZDEzZDg2MTI4NGQ0MTEwYzliZjA2NGQ1MGQyZmM4Nzk3YjNlNzIyMzRlNmMwYTZhMTBiZDhlMjU3YTYyYiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNmU3ZGE4ODFhYzUzZGRiMDUzOWEzMjFhZDAzODFjMmYwZWZkMTdlZDBlZTVkYTlhOTNhNDdlZjQ3MjIxM2RkZCJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.11.0",
+    "at": "2026-12-24T00:07:25.553Z"
+  }
+}
