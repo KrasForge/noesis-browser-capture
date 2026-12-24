@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:e45f28b23a8a0caf890931a06bb8c1a6cdebddc55818c660295ec2ef84518085",
+  "claims": [
+    {
+      "id": "claim_114895c6ebbb4d048d4c6f9370790010",
+      "statement": "The Noesis end-to-end test is skipped unless NOESIS_TEST_PYTHON is set.",
+      "evidence": [
+        {
+          "resource": "repo://tests/e2e.test.js#L12-L12",
+          "version": "repo-lines-v1:sha256:7d3bffbb163607d896a9c5ac8d247def398c430044970f674638b335fe2e2618:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiN2QzYmZmYmIxNjM2MDdkODk2YTljNWFjOGQyNDdkZWYzOThjNDMwMDQ0OTcwZjY3NDYzOGIzMzVmZTJlMjYxOCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiN2QzYmZmYmIxNjM2MDdkODk2YTljNWFjOGQyNDdkZWYzOThjNDMwMDQ0OTcwZjY3NDYzOGIzMzVmZTJlMjYxOCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZWFiZWFiMzMyOTNjNzAwMzE0ZmQyYTI1NTU5MjNlZWU1YTFlNmM1OTYyY2U3NThlNmQ1NjMwZGU1MTk2MmI2NyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYjhlM2U1MzlmNzQzMTZkNTRmZWM0NjBmNTI4ZmZkMzNjZmEyOTZjMmY4YTBhYzYxMGU3MGM0ZDg5NDc2ZmU1NSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_9a8684a2869d4972ba5b5e61e1d08d96",
+      "statement": "The Modulo routing test is skipped unless MODULO_ORACLE_TEST is 1, and it writes to and cleans up a live server.",
+      "evidence": [
+        {
+          "resource": "repo://tests/oracle-routing.test.js#L1-L2",
+          "version": "repo-lines-v1:sha256:c0861f7529e9d3150baeb177e1b1f6efaefaaba06ffff2d74b3ce2f3f8d538d6:eyJzZWxlY3RlZExpbmVDb3VudCI6MiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYWVlMWFlZTczZTFhMmUyNjBkZjljYTI1OTMyNDA4NjY4N2YxOTZiYzQ0ZmM2ZWRiNzJmYTVkNGIyN2QwZjFhYSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNGM4YzJiOGU2YmFjYjEzNzEwZWI3MGJlYjM0NzkyOGZiOTE3NjQxZmY1NWI2YWZmZDQ1OTM5M2FjNjA4NGQxMCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjAsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZGQzOThiOGU1MjNmNDliMmVkZDI0MGEzZTJjOTFlOTZlNTAyNTE1MTc4YmVhYjI1MjlhMzY5OGRmYTY3NjNiNiJ9"
+        },
+        {
+          "resource": "repo://tests/oracle-routing.test.js#L30-L30",
+          "version": "repo-lines-v1:sha256:10ad40ae88c57c24ec98c1a290aaff4027896d6d880252759a62714df7a6cd5c:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMTBhZDQwYWU4OGM1N2MyNGVjOThjMWEyOTBhYWZmNDAyNzg5NmQ2ZDg4MDI1Mjc1OWE2MjcxNGRmN2E2Y2Q1YyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMTBhZDQwYWU4OGM1N2MyNGVjOThjMWEyOTBhYWZmNDAyNzg5NmQ2ZDg4MDI1Mjc1OWE2MjcxNGRmN2E2Y2Q1YyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYmQwZjJkM2EzYWFkYTI3NTg2NDU3OGQwYTQzOTE1NjM4ZDU0M2ZlY2EyYzk0ODU4ZGI5NDEyMTFlODZjZWYyYiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYWQ4NGIwMDcyZjY5ODhhMjAwYzI5MzExZmUyZTE3MjI0ODAzMTI5YmRkMDVlYzYxOTc2ZDE0NzgyOWRlMTk3ZiJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_19b25590055b47968f26deff0f82b885",
+      "statement": "The integration server refuses to start without a Noesis checkout in NOESIS_SOURCE_DIR.",
+      "evidence": [
+        {
+          "resource": "repo://tests/live-server.py#L6-L11",
+          "version": "repo-lines-v1:sha256:b14ed91eb849a040c9cb35bb0184df02717398bd40b7c53c64e010220e39121e:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMDJkNmY2NDY2OWU2MTQxYzdjZGM5ZTFlODM4ZGZhNTI4ZTRjNzc2ODVkMzkyNzk0YzBiYmI2NzNkMTExZTllNiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOTIwMzFkYTBkMDBlMGRlMjllY2JhZGM5MjE3YTNhYjEwNGU1OWIwOTZhMTQ1NTI3NWNmODhkYTI2NGM4ODA5OSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMzlmMWJmYTIyM2I4ZTQ4YjAxNGY3NjUyMjFlYzE0MzRmOTc1Y2IyNWY0ZWMzNjMyOTA2NzE3OTg1YjEwNjQzMCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZjlhMzhjZDg4MGZiY2YzZTZiNjE5MGU1ODdmNDhkZDAzYTQwOTk2YTQxM2FjMjlkMzBiYzMyNGNiMWY3MTkzOSJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.11.0",
+    "at": "2026-12-24T00:07:25.553Z"
+  }
+}

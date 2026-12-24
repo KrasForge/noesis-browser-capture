@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:87c80b8ba6bdc8baeff816b95fbb495342fc3cd121d6e5b117773c8fc7bd83fc",
+  "claims": [
+    {
+      "id": "claim_a2dbe5285ec348b5b3f0b0fe48547cfb",
+      "statement": "Each source of a batch is sent with a command key made of the capture key and its index, and a fixed expected revision.",
+      "evidence": [
+        {
+          "resource": "repo://core.js#L123-L131",
+          "version": "repo-lines-v1:sha256:3ca06831b1d816958449c3723765ca365cd8797ae7f9a02868a43fc440cff269:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNWRhYmRjZDEwMWUzYTJjMGEzMzk2MjExZTdmYzkwYWM4MTJmYmIyMWQxOTlmMGEzYzRjMDk3MjM4MzdkNjM2YyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMjJkMTFjYWY0M2U5N2VmMzY5ZTZiZWVkMWEyNjhiZDA1ODM4ZjI5YjlkZDI1NGJmNjliYTY0ODg0MTQ3MjM0YSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTRmYzNlYjM4MTg2ODliMzljNGMxMjY0MTc1NTdiNzllOGRhMjBkMzdkZTUyNzRlYjc0NGFhZjllYjQ2Mzc3ZSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZjAxYTJlMzE3Zjc5ZTI5OTU3N2Y0MTBkOGExNDU1YjUyZTU2NmZiMGFhMmNlYmE4MjI2OTIxZjQzNTYxN2I4NSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_dfaa388378974f63abc0cdfb0aadfb0e",
+      "statement": "The receipt is stored and the pending capture removed in a single storage write.",
+      "evidence": [
+        {
+          "resource": "repo://queue.js#L51-L53",
+          "version": "repo-lines-v1:sha256:7c826a5fef7b709e3dee53f986eb92757d3ceb88fe8f3f0c763ebbb90dea8d39:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNGY1ZTRiMzA3MGNiN2NmOTJkZjU0MTE1ZmI5NDA5ZmUzOGEwYzdiZTU4NmViNGMyOGI3ZTgzOGYwOTg1YWZhOCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMmIyZGJhOGIyMmQyMzY4OTAxMTAyOWI0MGM2YjE1MGFhODZkYzNjMzZkNDU4ZjBhZTNlY2I4ZTI3ZjRlNjhkNCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZGEwMzg1M2NhNmI1ODQ4MDZkZDE3ODI0NjFiMjAwZmY1MjE5MGQ3MTJmYjZkMzQ3ZTNlYTM5ZjJiOGQ5OWUwNyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZjE3ZGI3NTlhMGIxNGUwNGRjYTM1NzNiMzI5ODc3M2I2MTQ1ZWNlYzQxY2VmYTcyMjJhMDkxNTQ5Y2FjNGRiNyJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_d832adb2583945be859412547b9671fa",
+      "statement": "A retry is refused if the hash of the current tokens differs from the one stored with the capture.",
+      "evidence": [
+        {
+          "resource": "repo://queue.js#L44-L47",
+          "version": "repo-lines-v1:sha256:c9caa3e97407c197831b7e5c0482fbb16bf2b226597ae254ef4c6d27ae733517:eyJzZWxlY3RlZExpbmVDb3VudCI6NCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZmRiNGQwM2E2NTA1Y2RlODg5NTBjZGRlNjY4NzE5YzQ0YzdkZjA5Mjc5NzhhNjRjNzU0MDJhNDNiM2E3ZGY5NiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZWVkYzIyMWVmNGFlZjc5MGNiZmQxZmE3NGNjMzU3OTgyMjRlMTdhNDk0YzgzZWNmM2QzYmJhY2JhNWY3OGNlOCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiODEwNGMwZDkyMDNiMGUwNjQwZmVjMDY3NThlNmJkYThhZDNiNzNkNDExNTEyMjY2YWI0YjIyMzIxNzBjNDRmOCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZGEwMzg1M2NhNmI1ODQ4MDZkZDE3ODI0NjFiMjAwZmY1MjE5MGQ3MTJmYjZkMzQ3ZTNlYTM5ZjJiOGQ5OWUwNyJ9"
+        },
+        {
+          "resource": "repo://queue.js#L57-L60",
+          "version": "repo-lines-v1:sha256:c1d4463d247ab68006461248edb5a1219c912a1cfc7b2b2fc1c9b3e9da9bca15:eyJzZWxlY3RlZExpbmVDb3VudCI6NCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYTYyZmQxZmJhMzlmOTk4YzRhYjY4MmVmMzQ2MDk1ZGFiYjVjZTg0ZmIwMGQxNDkzMTIxMDY3MGJjZmFiZTY1NCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNDEyY2EzNDVjY2Y3NWJmOWMwODA2YmNlNjk1YmU4ZGU4MDhiNzk5ODQyNTFhN2E1NGQyMDJjZjYxMDFkZDQ1MSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZjE3ZGI3NTlhMGIxNGUwNGRjYTM1NzNiMzI5ODc3M2I2MTQ1ZWNlYzQxY2VmYTcyMjJhMDkxNTQ5Y2FjNGRiNyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjAsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_0e73e45f20214d169670b8a27b1823cc",
+      "statement": "The queue holds at most 20 captures and 4 MB, and entries expire after seven days.",
+      "evidence": [
+        {
+          "resource": "repo://capture.js#L3-L4",
+          "version": "repo-lines-v1:sha256:9cd8f19ab0c86d90f87899c08a2acd8d745c60ad9dfc546e18eda20829d3c5af:eyJzZWxlY3RlZExpbmVDb3VudCI6MiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOWRjYzhlZDlkZWNlNTc5YzkxNjliNmJlYjEwN2ViNGNkZjAyOWMyODc3MTY2MzM2YTk5YTczNTg5YTRlOTQwMSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMTA1MDFmMTYyZDIxOWUzOWU0MzU2NWQzNzJkODEzZTliMDY4YWQ1NTA3ZGMyOTQ2ZWQyOTU2MDVjMmJhNTIxNiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjIsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMzBkODNhODdmYTE1ZWQ5OWQxNjA3OTQ2OGVhYTRhMjUzNzIyNjEyMmIzN2IzODBhODRiNWE0ZDYxNWZiNWM3YyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYjc5MTBkNjlhNDI1N2U2OGVjZWFmODU1ZGU1MzVlYzMzZTY5ODQwYWM5N2I3OGFjMjQ4ZThkMTU0NzVmMDU5MyJ9"
+        },
+        {
+          "resource": "repo://queue.js#L33-L37",
+          "version": "repo-lines-v1:sha256:5b0d57ac8adda86e9868949b370a521b6af0e96de29587d028c66e20067ec75d:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNWIyZDhjOTE0NDk5NGM5MGY4MjQ0MDIxYTQ3ZDQ1NDRlOTk2Y2I3ZTUwOWRkZDVmNDlmODA4YWVkNTQxNmZiMCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZWFjYzM2NmJiOWRhNWUyNDk2NDczMjFkNjc3NzkxOTBlMzY0MTM2ZWZiZjI0MTk0MzY4NGNlZjJiZjY5ZWNlMyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMWVmZjBkNDBiOWIxNTJiM2ZlYmIyZmRmNjRjYjc0YjgwYTg2OTU1NWRiOThlM2U5NmZjZTFmMDM5Nzk2NWZkNCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiOGNkNjY5N2FhOWE0YTljYjhkYjM0ZWU2YzgzNmNlNzEyMWFjY2MwNzNiNWY4N2ZjM2RjZmYyZDZlYjQ1MzNhNCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_2d087ddf67744ef39088e4a248ac5a6b",
+      "statement": "A changed endpoint or namespace and an expired capture are rejected before anything is sent.",
+      "evidence": [
+        {
+          "resource": "repo://core.js#L107-L110",
+          "version": "repo-lines-v1:sha256:7608dc75a19ed07a57e2d7521bbbdbd73dac33bc6751be3d31864f244d359242:eyJzZWxlY3RlZExpbmVDb3VudCI6NCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNTE5MWRiZjRkZmM5YzZiZjNkNzUzNjkzYTA5ZWMyZmYxZjlmNGZkMmE4Yzk1MjY0Zjc0NTgzZDQxMTk1NmJiMyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYTEyNzUzMmExYzQ5MGE5MDA0MWM2OTdlYWIyYWI3MDk2OTdkYjI5MmYyZjg0N2RlMDliNTJmMzFjZGZkNzdlNSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiOWE3ODBkOTUxNmI2MDZjYjg5YTk2NjQ3ZTg3ZGY5NTFkODIwZmM2ZmE2MmI4Yjc1ZTBjODhmMzU1YjA1NDIwZiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiM2E5YzZkZGM3ODYyNTQ5ZjNlNmU4OWQ2ZGZiZTgyYmE3MzZiZWM5OWZjNGE4YjllZTczYTQ0ODgwMjg5ODI5MCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_f704f1f5fb5d4854a6b135ef92e0ede1",
+      "statement": "An hourly alarm and browser start both prune expired entries.",
+      "evidence": [
+        {
+          "resource": "repo://background.js#L20-L29",
+          "version": "repo-lines-v1:sha256:e201d9b536863cbd69365d731fa71ad8752fb6fc211b73afea5fcf5738eb3a2f:eyJzZWxlY3RlZExpbmVDb3VudCI6MTAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImE3MTY0OWI2YmY3OTM5NTA3NDg0MmJhYTRkZTU4YWQzNWJmMDE2MWYwNDE4Nzc1MTBiYjNiYmFkNDZjOWQ1MmUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImY2ZjViNDBiMTU4NDU3ZDE3ODY0ZjIxNzkwNzg2ZGQ1YTJlY2RiNjRiNjZhNjUxZjc4OGQ0ZTI1Y2QzMzAzZDIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzOWMxMGM0OWEyMjU4MWU1ZjU3MzU1YzIxODg1OGRmNjExNmNiZjg4Y2RkYThiOWZkNmZiMmM2OWEwODk2ZWMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.11.0",
+    "at": "2026-12-24T00:07:25.553Z"
+  }
+}

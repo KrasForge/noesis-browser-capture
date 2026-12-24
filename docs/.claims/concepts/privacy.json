@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:1f70b4594fb2b9fcb27cf0b58e3aa434cc7f1a403930fc20f6eaffb89199c796",
+  "claims": [
+    {
+      "id": "claim_66120373628f4fffa00b68eb951edecc",
+      "statement": "A capture without explicit confirmation that the content is public is rejected.",
+      "evidence": [
+        {
+          "resource": "repo://capture.js#L34-L34",
+          "version": "repo-lines-v1:sha256:c0782dab88796c4063d00ab7875f3a40e9cba68b53134e5815e79b6444a9524c:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYzA3ODJkYWI4ODc5NmM0MDYzZDAwYWI3ODc1ZjNhNDBlOWNiYTY4YjUzMTM0ZTU4MTVlNzliNjQ0NGE5NTI0YyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYzA3ODJkYWI4ODc5NmM0MDYzZDAwYWI3ODc1ZjNhNDBlOWNiYTY4YjUzMTM0ZTU4MTVlNzliNjQ0NGE5NTI0YyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiM2Y4NDdlYmViNzMwNTBjZjUxNDNhNGFiMGVlMDc3MTlmNDg2OWU2MzNhMzNkZTA1Nzc4NDkyNTQ5NjcyNzhiMCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZDA3NDhlYjc0NWViNjFiMWYwODg1ODlmMDcwN2JhNDRiMmUyZGU0ZTc1YjY0Y2ZmOWY1NzhiZmNlOWYyMTdjOSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_3edeabcfd99e498594334e0a2825b414",
+      "statement": "Local names, IP addresses and names without a dot are excluded, and query and fragment are removed by default.",
+      "evidence": [
+        {
+          "resource": "repo://capture.js#L19-L30",
+          "version": "repo-lines-v1:sha256:3b0093e42b5cd52342aa7adad3fcfb2cf24ef68c65d786dfed318d0e8afdc51f:eyJzZWxlY3RlZExpbmVDb3VudCI6MTIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQwMjQ3NDEzMDg4NGMyYzQ3Nzg3ZTMwZGUyMWEyNDdjYjRlOTJlOWFiNzZkMTNhMjRhMzAyNGQxY2ZjMDk5ZmMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQxMmNhMzQ1Y2NmNzViZjljMDgwNmJjZTY5NWJlOGRlODA4Yjc5OTg0MjUxYTdhNTRkMjAyY2Y2MTAxZGQ0NTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImRlODJiMWI2NWZiZjM2YTZjMjU1ZGU3MzJkZjhlMGQyODM4MDg3YjlhYTI2MjQ4NmY0ODJiMjE4NmFhZTU1MDMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjNmODQ3ZWJlYjczMDUwY2Y1MTQzYTRhYjBlZTA3NzE5ZjQ4NjllNjMzYTMzZGUwNTc3ODQ5MjU0OTY3Mjc4YjAifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_ee37ebc507de448ab12b6faa716a5a36",
+      "statement": "A PDF capture may not contain text, and a selection capture may not be empty.",
+      "evidence": [
+        {
+          "resource": "repo://capture.js#L42-L43",
+          "version": "repo-lines-v1:sha256:fd36215c31a59c6db9e6302febe9da36bd0b55831348a3044840aac670db7779:eyJzZWxlY3RlZExpbmVDb3VudCI6MiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMjJlMmI1Y2NkMTM4MDkxMWQ0NDY1ZjQ4ODZkY2MxZmEzNDhmYmJjYzYxZDVhOGE1NTZjNzA0OGE0MTk1MWJjOCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZGQ3Y2U2OTUxYjE3ZWU1Yjc3NTExNDU2ODk5NTlhNWEwZjE4YzdhNjcwODU0YzViNWUzMDRlZTRiMTQ3ZTFjMSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYzVjMjQ3ZTEyMTlkNWE2YjE0ZWYxYTlmNDcyNTE1NDdlNjVlMTA4ZDAyODBkODU4YmU5YWY3NzFjNGI2YWM2MCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYjgwNjUyMDNlNjNhZmNiMmQzOTZjY2ViMDgwYmIzNDJjMGU1YTU0NjM0MDE0YTc4YTgyNTA1NzQwYzQ2YTRlMiJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_1ca42f91590748c1a507ee0fd8b1f50e",
+      "statement": "MCP requests omit cookies, refuse redirects and time out after 30 seconds.",
+      "evidence": [
+        {
+          "resource": "repo://core.js#L58-L62",
+          "version": "repo-lines-v1:sha256:ac670eb2ac82d64be19fbd13570dc4da984477601e97831df1aeecac547411dd:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZTM1NTBkMDk1MTdjMWE3ZGM0YTk3YjgzNGU5ZWZhMmEyMTdlYThlZjYxNzNiY2M5Y2IyNWI1OWViMmEyOTgwNiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMjJkMTFjYWY0M2U5N2VmMzY5ZTZiZWVkMWEyNjhiZDA1ODM4ZjI5YjlkZDI1NGJmNjliYTY0ODg0MTQ3MjM0YSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYTFlNzI2N2NiMzczMWE1ZDQxZTRlMmFhNWY1MTI0NjdmYmIxNzIzYzA5NDIxMTQ4MGI4ZmUzMTY3NDMyY2ExZCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZWIwOTA4OGVhNzIwMWRkNGFlOWU3MzM5YmFiODEzNWY4ZTkwMmMwMWJkYjM2NzI5ZDdhZDI4Yjc5M2UyNmZlZCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_95efe67de5ff4847b5e60c21095abd0d",
+      "statement": "Plain HTTP endpoints are allowed only for localhost and 127.0.0.1.",
+      "evidence": [
+        {
+          "resource": "repo://core.js#L1-L8",
+          "version": "repo-lines-v1:sha256:ace10d56520bc6da3737d8925b396e8c64eaa9eebea0efdea3366102b2b88801:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNWFiNzgyMTBiMGY0MjQyZWJjNWViY2NjYmQ4NWEwMjRkMDIzNDJiNWM0MWFmMjM1NTRkMzQwYzg2MGQwZTZiNCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNDEyY2EzNDVjY2Y3NWJmOWMwODA2YmNlNjk1YmU4ZGU4MDhiNzk5ODQyNTFhN2E1NGQyMDJjZjYxMDFkZDQ1MSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjAsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYzFkYTA5NWZjNTVlNDJjZjU3OWZjMDQ3MTc1NGY4YTNkNDdlYzIzNjEyMWU1Nzg4ZTFhNzI0NzA5OTdkZGEwMSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_0689a7e356a843ddac0a1805f4e4758a",
+      "statement": "Forgetting the connection removes the settings and the granted host and tab permissions.",
+      "evidence": [
+        {
+          "resource": "repo://options.js#L31-L38",
+          "version": "repo-lines-v1:sha256:39843542b869501988f0000aa7efd0edb675de196e30697665cc454b92c48a7a:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZTRlNDg2NzU1MzM2ODZlNzI0YWQ0OTI5Njc2YTJiNzg3OTQ0NzIzNGYwYWIyOWY5M2Y0OTI3NDA1NzZkMTc5NSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZjZmNWI0MGIxNTg0NTdkMTc4NjRmMjE3OTA3ODZkZDVhMmVjZGI2NGI2NmE2NTFmNzg4ZDRlMjVjZDMzMDNkMiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMmVlMTcxNGI4OWRlYjg2OWY5NTU3Njk5NGQyOWZiMWVjMmIyYmZhNzJhYmUxYjliYTg1OTdmN2EwOThmY2E0MSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZGVmNDMxYmNiNmM4NzY5ZGE1NmYyMjc0ZjM4YmE4NzZiNjI2ZTY2YzQ0NDA5YzlkYjI3MzAwOGE3MGZjNWUzYyJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.11.0",
+    "at": "2026-12-24T00:07:25.553Z"
+  }
+}

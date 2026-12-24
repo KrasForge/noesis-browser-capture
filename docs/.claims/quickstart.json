@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:96dccb295cd10e9b86ca49d0126bddab902e5cc6015ba6d9a1c15e46623c7057",
+  "claims": [
+    {
+      "id": "claim_9f50dde9e0224b0cb2d3972acd575fcd",
+      "statement": "The extension needs Firefox 142 or newer and does not run in private windows.",
+      "evidence": [
+        {
+          "resource": "repo://manifest.json#L38-L38",
+          "version": "repo-lines-v1:sha256:b619533241ce4f9d65e12e9fbfe3f4fa60f475923703130464698d1251562377:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYjYxOTUzMzI0MWNlNGY5ZDY1ZTEyZTlmYmZlM2Y0ZmE2MGY0NzU5MjM3MDMxMzA0NjQ2OThkMTI1MTU2MjM3NyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYjYxOTUzMzI0MWNlNGY5ZDY1ZTEyZTlmYmZlM2Y0ZmE2MGY0NzU5MjM3MDMxMzA0NjQ2OThkMTI1MTU2MjM3NyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYTljYjhkZTFjY2MyNmY1YTVkOGJkYTlkMTBlY2Q5ZTU2M2Y2ZDRhN2MxNDhlZGIwNzcwZDZlMjU5YmYwMWZjNiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNGVhZTBkMGFhNjA2OWNmODUwMDk5MGMwYjA5ZGQ0YWY4YTk3MDgyOGM1MDcyZmMwZDgwODExMWU2MzRhOGIzMiJ9"
+        },
+        {
+          "resource": "repo://manifest.json#L6-L9",
+          "version": "repo-lines-v1:sha256:37f0d94f996b0b1ba65d8be7551a097f388924a31e55b02bd2be0ceb6f9229f5:eyJzZWxlY3RlZExpbmVDb3VudCI6NCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOWM4MDkzYmM4OTBhYjRkNmRiY2ZmZDI2NmUzZGI4MDYxYmMzYWQzNjJlNTQ2MGIxNDI3NTA3MGI3MTgzNDlhOSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZDc4ZDE5ZjMwNzRmNTZjNjViNmZhNjBhNTdmY2UwZjdkMTM5ZjgxMDdiNjkyMGEwOWRkZjg2Y2JhOGQ4OWIwYiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNTMzMTMzN2RiYzU1NzgyOWNlNjNjMjUyYjc4YmMyMTM2MjBlZTJmZWY1Y2RjYmVjNzQ4NDYyYzcwZTJkYjYyYSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYmM0MjgyNDJmYWY1MDJhNTMwNzcxNTJmYjVjYTI2NThlNzU1MjNkOTE0OTRmNjIxMzcxZTRjMTg3OTlkMjIyZCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_57ae13aaca8949378ed1f778d20fe369",
+      "statement": "Saving the connection asks Firefox for access to the configured hosts only.",
+      "evidence": [
+        {
+          "resource": "repo://options.js#L23-L27",
+          "version": "repo-lines-v1:sha256:a67ae7efa404662cb5541495c984dad9f1ae2f56c8046ac3096192e92282cc38:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNDliZmJlMWU2YTM2M2Q3YmZmZjQ5NWQ1MDAzMmM3ZDU2NDc5Yzg3ZGJjMzRhOGI3NDIyMjg5NmMxNjg4N2Y4ZiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZmY4ZWIyZGY3Yjk4MTg0NjdlMGJjNmE2MGRiODQ5NzhhY2IxYWUzNjNkYjVmMmNmZjM4Njc3OTI5OTVhNjQzOSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNDk5OTg5YWM0MmUwYzM1NjY5NzdiMjdlZDMxZDkwZGRiNWExZjk0NmNiZjIwYzk2NTBjNWZkNDdkZTcyZGJjZCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMmVlMTcxNGI4OWRlYjg2OWY5NTU3Njk5NGQyOWZiMWVjMmIyYmZhNzJhYmUxYjliYTg1OTdmN2EwOThmY2E0MSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_57739bbdb0b14320bddfbac05a262ea8",
+      "statement": "A Modulo origin and a Modulo token have to be given together or not at all.",
+      "evidence": [
+        {
+          "resource": "repo://options.js#L20-L22",
+          "version": "repo-lines-v1:sha256:499989ac42e0c3566977b27ed31d90ddb5a1f946cbf20c9650c5fd47de72dbcd:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMGIxYmFkZTRmMjE1MDJiYmY1Yjk3MTEwNjRlNGFkN2EwZmRiOTJlZDgyMWEwNmYyYTExODdjYjczMzc1M2NhOSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOTQ3MzVjZDdmOWNlOWM1ZTYwMmM3ZGI0Y2U2MTlmMjZjZTY5N2NkNDJmZWY0NDIzMWFkZTlhMDFhNzhhNDk1YyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiY2ZlY2Q0OWMwMGI0MjhiM2E4NDBkMmQ1YmY5OTFjN2UyODBiMGZlMDczMTdmNDQ3YmY4ODZhZTljZGRhZTdiNSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiODAyMDc5NmFmNTk2ODJmNjY5MmNlMWJlNDcwNmRhNWY0ODFlNzQzYWQ4NmM3MTEzZTBjNDU4ODg1YzBkZjc1NCJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.11.0",
+    "at": "2026-12-24T00:07:25.553Z"
+  }
+}

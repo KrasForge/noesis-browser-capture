@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:2c329eb9873345feffef4cd47fb9e129749bf1ec9fcce611c65983e070dcbb62",
+  "claims": [
+    {
+      "id": "claim_3c52c26279c241d9bcdea9098b9ba2ba",
+      "statement": "The example service listens on 127.0.0.1 port 8129 only.",
+      "evidence": [
+        {
+          "resource": "repo://deploy/noesis-capture.service.example#L11-L13",
+          "version": "repo-lines-v1:sha256:8761902590eb99de29ce5dae96247f8792fcd1060801de3cc519097af909cb40:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMDkwNTVkMWYyNzg0NWNmMTY4ZDY3Yjc4ODM4ZTBiMzY3ZDRjYTQ1NjRjMGUzM2ZiNzc2MGJhY2RhMzhkMWUwYyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZTY0ZGNlMmIxYzE4MzNlYzVmZDZjZjY0Yzg1YTkzNDFlNGRmYWU0ZDFiMGEyY2M3MmRiODlkNzAxZDI0OGUyYiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNjBjNDMwMWY4MzBmNGU0NzllMTVkY2ZjNjNiYTYzOGZhMmMwYTc1YTJiNzI0Yzk2MGNjOWYyYjVmODNhNTY2NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiM2I3ZDFiYjM2NjdjNjFlZDJiYTg2YzFjNjBkZWFlYzdkZWM4MDRhY2JjZDc5ZTFhZGU5YWM4MmI4MjUwMGVkYiJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_52d009ce4b84470c90bb1397b775318b",
+      "statement": "The example service may write only to its data directory.",
+      "evidence": [
+        {
+          "resource": "repo://deploy/noesis-capture.service.example#L18-L23",
+          "version": "repo-lines-v1:sha256:9ad5a4a43c2913307b7c862302e517e21638437948e0084af0637adb2b74c12e:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMjE0N2M0NWZjNWY4ZWVmMjkxNTkzYjY1Mjg2YzdhMzBjZWY4YTIxYzRjOGU1YTcwYjhjMjIxMDNjOTIxYTMwYyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNTQ5Mjc1ZDBiYTA1MjU1YmExYTZiNjcxNTdhOTE2YmNlODI3MGM0YWZkNGFiMmY4MDBiNTlmNTE1NTNiMjJlMiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYWM1OTE3NzM2OTM4YTM3MDc4ZDdkZDAwMjcwNzMxNWFjMzhkYTkzZDc1ZWQ5NDgyNGI2OTM5NzkwMDY5ZjYyNCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYWQ3MWE5ZGE5MWE4Mzc2NDBiNjJiN2FlZjcyMzE0OGVlZDkyNGZmOTYwZDZiMDhlYjg0MDA5ZGFlYWE4NGU2NSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_abdbbca777b64be88699cd48ae9ce4c9",
+      "statement": "The build leaves out credential files, databases, tests and deployment files.",
+      "evidence": [
+        {
+          "resource": "repo://web-ext-config.mjs#L4-L8",
+          "version": "repo-lines-v1:sha256:9de1820f4fb3543fa610af4b4c050fc06a342cbaf61e712bcf7861b1dd6b11e7:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZTFkOGU1YWNmZGU0ODQ1MGUyZTMxMmM5ZTdmMmU1NDNkMGE2ZjliZmIzYzRhOTNkNWJkZGMyZWIzZDdiZmYzOCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOTY0ZDhjMDczNDI5ODkzMTAxNTc2ZDg4ZDk5MTI3ZTg5ZDY4OTFkM2IxN2U4OWRmMDJlYzlhZTcwNzA1ZDhiZSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYzk4NmNmOWFhOWViNjg1OGYwM2UzZjI4ZWUwZTdhMjU3YjIwYzJkYWYwODViYjNkOWUwMDRjMDY0ZWQ5YzdjNiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjIsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiY2IwZTgzMDExMTkwMTNmMGNmMzIxYjk5ZjJlODRjN2M2NjM3YmY2OWI2ZWVmZWY0ODZiYzkwNzc5NTk5OTVlOCJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.11.0",
+    "at": "2026-12-24T00:07:25.553Z"
+  }
+}
